@@ -376,7 +376,8 @@ button {
 }
 
 .hero-slide-one {
-  background-image: url("https://jallundharsweets.com/cdn/shop/files/IMG_21_1800x1800.webp?v=1741608985");
+  background-image: url("assets/sajawal-storefront.png");
+  background-position: center 30%;
 }
 
 .hero-slide-two {
@@ -1103,8 +1104,8 @@ h3 {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(3, 17, 11, 0.95), rgba(3, 17, 11, 0.48)),
-    url("https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1800&q=86") center/cover fixed;
+    linear-gradient(90deg, rgba(3, 17, 11, 0.92), rgba(3, 17, 11, 0.34)),
+    url("assets/sajawal-gift-box.png") center/cover fixed;
 }
 
 .experience-content {
