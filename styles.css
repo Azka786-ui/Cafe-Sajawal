@@ -730,6 +730,21 @@ h3 {
   transform: translateY(0);
 }
 
+.price-pill {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin: 0.75rem 0 0.2rem;
+  border: 1px solid rgba(199, 221, 176, 0.55);
+  border-radius: 999px;
+  padding: 0.42rem 0.7rem;
+  color: var(--black);
+  background: linear-gradient(135deg, var(--pistachio), var(--gold-soft));
+  box-shadow: 0 10px 26px rgba(184, 207, 139, 0.16);
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
 .cart-add {
   display: inline-flex;
   align-items: center;

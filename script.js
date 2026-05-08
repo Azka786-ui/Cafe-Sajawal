@@ -34,24 +34,28 @@ const menuItems = {
       name: "Fresh Cakes",
       note: "Elegant bakery cakes for birthdays and gatherings.",
       price: "Order Ahead",
+      amount: 1800,
       image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85"
     },
     {
       name: "Biscuits & Cookies",
       note: "Tea-time bakery staples with a crisp bite.",
       price: "Daily Fresh",
+      amount: 650,
       image: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=85"
     },
     {
       name: "Pastries",
       note: "Soft layers, cream, and cafe-style presentation.",
       price: "Bakery Counter",
+      amount: 450,
       image: "https://images.unsplash.com/photo-1587241321921-91a834d6d191?auto=format&fit=crop&w=900&q=85"
     },
     {
       name: "Fresh Bread",
       note: "Everyday bakery freshness for home and cafe.",
       price: "Morning Batch",
+      amount: 220,
       image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"
     }
   ],
@@ -67,18 +71,21 @@ const menuItems = {
       name: "Tea Pairings",
       note: "Sweet and savory bites for cafe evenings.",
       price: "Cafe Favorite",
+      amount: 350,
       image: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=900&q=85"
     },
     {
       name: "Savory Bakery",
       note: "Fresh, filling options for quick family stops.",
       price: "Daily",
+      amount: 500,
       image: "https://images.unsplash.com/photo-1621743478914-cc8a86d7e7b5?auto=format&fit=crop&w=900&q=85"
     },
     {
       name: "Party Snacks",
       note: "Easy selections for guests, offices, and gatherings.",
       price: "Pre-Order",
+      amount: 1600,
       image: "https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&w=900&q=85"
     }
   ],
@@ -94,18 +101,21 @@ const menuItems = {
       name: "Eid Assorted Box",
       note: "Premium mithai selection for family visits.",
       price: "Festive",
+      amount: 2500,
       image: "https://images.pexels.com/photos/19151502/pexels-photo-19151502.jpeg?auto=compress&cs=tinysrgb&w=900"
     },
     {
       name: "Wedding Trays",
       note: "Elegant sweets for nikkah, mehndi, and walima gifting.",
       price: "Custom",
+      amount: 4500,
       image: "https://images.pexels.com/photos/34191837/pexels-photo-34191837.jpeg?auto=compress&cs=tinysrgb&w=900"
     },
     {
       name: "Corporate Boxes",
       note: "Respectful gifting for clients and office celebrations.",
       price: "Bulk Orders",
+      amount: 3500,
       image: "https://images.pexels.com/photos/31746088/pexels-photo-31746088.jpeg?auto=compress&cs=tinysrgb&w=900"
     }
   ]
@@ -157,6 +167,7 @@ function renderMenu(category) {
           <div>
             <small>${category === "seasonal" ? "Festive Highlight" : "Fresh Today"}</small>
             <h3>${item.name}</h3>
+            <span class="price-pill">${formatPrice(item.amount)}</span>
             <p>${item.note}</p>
             <button class="cart-add" type="button" data-name="${item.name}" data-price="${item.amount || 1000}">Add to Cart</button>
           </div>
@@ -180,6 +191,11 @@ function renderReview() {
     <p>${review.meta}</p>
   `;
   window.setTimeout(() => reviewCard.classList.remove("is-changing"), 560);
+}
+
+function formatPrice(amount) {
+  if (!amount) return "Price on request";
+  return `PKR ${amount.toLocaleString()}`;
 }
 
 function moveReview(direction) {
